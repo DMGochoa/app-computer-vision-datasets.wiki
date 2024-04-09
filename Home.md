@@ -42,7 +42,7 @@ To get started with SQLite, you can download the latest version from the [offici
 1. **Clone repository** 
     
    ```console
-   git clone git@github.com:bc-lt-at-fs-03-devops/banking-web-ui.git
+   git clone git@github.com:DMGochoa/app-computer-vision-datasets.git
    ```
 
 <a name="createvirtualenv"/>  
